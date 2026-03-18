@@ -26,6 +26,8 @@ Jörg asks for step-by-step plots of the MITRA data processing:
 Natalia will put MITRA evaluation code on github.
 
 
+***
+
 **Project Progress Meeting 16.3.2026**
 
 Natalia Engler, Jörg Klausen, Wolfgang Finsterle (minutes)
