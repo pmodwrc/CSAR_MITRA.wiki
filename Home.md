@@ -42,3 +42,16 @@ Natalia found that the window transmittance depends on the data evaluation metho
 Jörg recommends to flag the raw data (automatically or manually) before processing to reduce the noise and outliers in the results plots.
 
 **Natalia will present the results and the steps leading towards them for four measurement days of IPC-XIV (Sep 28, 29, Oct 2, 8) in nice and clean plots.**
+
+
+***
+
+**Project Progress Meeting 23.3.2026**
+
+**Agenda:**
+
+1. Results of MITRA measurements during IPCXIV.
+
+2. Discussion of methods for calculating transmittance.
+
+
