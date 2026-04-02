@@ -97,7 +97,8 @@ Natalia presents the project plan "CSAR/MITRA WRR replacement" on the Github Can
 
 **Natalia answers the Laurent's question confirming that further measurements are planeed in April. Wolfgang confirms that PMOD takes measurements whenever the wether it allows. He notes that in the period from mid April till the end of April the solar tracker cannot be operated because of the construction site at PMOD.**
 ** Peter notes that there will be uncertainty in the results due to a limited number of datasets, which can be diminished with the growing number of the collected datasets.**
-**Natalia emphasizes that it is important to always follow the same MITRA operation procedure. Before the measurements, the quarts window should be cleaned. Otherwise, it would be difficult to differentiate between the effect of dust deposited on the window, the instrumental drift or seasonal effect. Laurent: it should be a part of standard operation procedure. Wolfgang confirms that the window was not cleaned since the IPCXIV. The cleaning procedure is always applied if the measurements are performed simultaneously with CSAR**
+
+Natalia emphasizes that it is important to always follow the same MITRA operation procedure. Before the measurements, the quarts window should be cleaned. Otherwise, it would be difficult to differentiate between the effect of dust deposited on the window, the instrumental drift or seasonal effect. Laurent: it should be a part of standard operation procedure. Wolfgang confirms that the window was not cleaned since the IPCXIV. The cleaning procedure is always applied if the measurements are performed simultaneously with CSAR and is a part of the standard modular procedure. For the last measurements the cleaning procedure was skipped because it takes at least half an hour or even more to take the window out of the instrument, prepare a ultrasonic bath, to conduct the cleaning, to dry properly and mount the window again on the instrument.
 : 
 
 
