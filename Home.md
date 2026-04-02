@@ -55,3 +55,24 @@ Jörg recommends to flag the raw data (automatically or manually) before process
 2. Discussion of methods for calculating transmittance.
 
 
+***
+
+**Project Progress Meeting 2.4.2026**
+
+**Agenda:**
+
+1. Results of MITRA measurements during IPCXIV.
+
+2. Discussion of methods for calculating transmittance.
+
+
+Natalia Engler (minutes), Jörg Klausen, Laurent Vuilleumier, Wolfgang Finsterle, Peter Blattner
+
+**Natalia presents the project plan "CSAR/MITRA WRR replacement" on the Github Canban MITRA setup for easier tracking of the project progress. The plan contains weekly tasks assigned to Wolfgang and Natalia. Natalia's part is focused on the characterization of window transmittance measurements with a goal to improve the understanding of the measurement uncertainty  and to identify ways to minimize it as well as to define conditions for the measurement procedure. The main tasks are to process the available datasets to perform the Allan deviation analysis in order to interpret noise and investigate possible drift contribution. This analysis is helpful to find the optimal period time for MITRA operation (sitch period for open and closed states) to define standard operation procedure for the instrument. The second task is to investigate the influence of varying environmental conditions such as wind, and AOD. We want to see whether we could define some conditions maybe restrictions for the MITRA measurement procedure. At the end of the project (end of May) a final report will be delivered. However, currently we have a limited number of datasets to perform the mentioned analysis (mostly data from IPCXIV and previous years). This may have affect the conclusion of the performed work. It may still be limited. **
+**Natalia answers the Laurent's question confirming that further measurements are planeed in April. Wolfgang confirms that PMOD takes measurements whenever the wether it allows. He notes that in the period from mid April till the end of April the solar tracker cannot be operated because of the construction site at PMOD.**
+** Peter notes that there will be uncertainty in the results due to a limited number of datasets, which can be diminished with the growing number of the collected datasets.**
+**Natalia emphasizes that it is important to always follow the same MITRA operation procedure. Before the measurements, the quarts window should be cleaned. Otherwise, it would be difficult to differentiate between the effect of dust deposited on the window, the instrumental drift or seasonal effect. Laurent: it should be a part of standard operation procedure. Wolfgang confirms that the window was not cleaned since the IPCXIV. The cleaning procedure is always applied if the measurements are performed simultaneously with CSAR**
+: 
+
+
+
