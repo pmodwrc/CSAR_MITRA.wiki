@@ -6,7 +6,7 @@
 
 Natalia Engler (minutes), Jörg Klausen, Laurent Vuilleumier, Wolfgang Finsterle, Peter Blattner
 
-1 Natalia presents the project plan, "CSAR/MITRA WRR Replacement," on the GitHub Kanban board to facilitate tracking of the project's progress. The plan includes weekly tasks assigned to Wolfgang and Natalia. Natalia’s work is focused on the characterization of window transmittance measurements, with the aim of improving the understanding of measurement uncertainty, identifying ways to reduce it, and defining suitable conditions for the measurement procedure.
+Natalia presents the project plan, "CSAR/MITRA WRR Replacement," on the GitHub Kanban board to facilitate tracking of the project's progress. The plan includes weekly tasks assigned to Wolfgang and Natalia. Natalia’s work is focused on the characterization of window transmittance measurements, with the aim of improving the understanding of measurement uncertainty, identifying ways to reduce it, and defining suitable conditions for the measurement procedure.
 
 The main tasks involve processing the available datasets and performing Allan deviation analysis to interpret noise and investigate possible drift contributions. This analysis is expected to help identify the optimal cycle time for MITRA operation, including the switching periods for open and closed states, and to support the definition of a standard operating procedure for the instrument.
 
