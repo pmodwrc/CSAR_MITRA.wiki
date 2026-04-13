@@ -23,3 +23,6 @@ Natalia stresses the importance of following a consistent MITRA operating proced
 It is further noted that measured transmittance values and their uncertainties may be correlated on short time scales, for example due to heat transfer within the instrument, given the MITRA detector time constant of approximately 9 seconds. This correlation is not expected to apply to measurements taken on different days.
 
 Natalia presents plots of the measurement uncertainties during the IPCXIV period, overlaid with measured wind speed averaged over one-minute intervals, to investigate a possible relationship. It is noted that wind speeds were very low on three of the days, remaining below 1 m/s. Based on the plots, no clear correlation between measurement uncertainty and wind speed can be identified.
+![Folie1](https://github.com/user-attachments/assets/eee8659f-20bd-4782-b7b6-429899af0659)
+![Folie2](https://github.com/user-attachments/assets/7fb14056-a6ca-4f24-b459-90cb4b30b339)
+![Folie3](https://github.com/user-attachments/assets/c603434d-3109-4e09-926e-916611a15613)
