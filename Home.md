@@ -23,4 +23,4 @@ For the latest project status, refer to the most recent meeting page.
 
 [Project Progress Meeting 13.4.2026](https://github.com/pmodwrc/CSAR_MITRA/wiki/Project-Progress-Meeting-13.4.2026)
 
-[Project Progress Meeting 13.4.2026](https://github.com/pmodwrc/CSAR_MITRA/wiki/Project-Progress-Meeting-27.04.2026)
+[Project Progress Meeting 27.4.2026](https://github.com/pmodwrc/CSAR_MITRA/wiki/Project-Progress-Meeting-27.04.2026)
