@@ -3,7 +3,7 @@
 1. Impact of environmental parameters on measurement uncertainty.
 2. Update on the impact of wind and Allan deviation analysis.
 
-Jörg Klausen, Laurent Vuilleumier, Peter Blattner, Natalia Engler (minutes)
+Jörg Klausen, Laurent Vuilleumier, Peter Blattner, Natalia Engler (minutes). Wolfang Finsterle sent his comments after meeting (**in bold**).
 
 NE presents the results of the analysis investigating the impact of the zenith angle and environmental parameters (aerosol optical depth, the Ångström coefficients alpha and beta, and integrated water vapor) on measurement uncertainties. The rates and mean values of these parameters, averaged over 10 minutes, were compared with the relative uncertainty of the transmittance measurement in the corresponding time intervals over six days. For each relationship, the Pearson and Spearman correlation coefficients were calculated to assess the presence of a correlation.
 
@@ -11,11 +11,23 @@ These coefficients indicate a moderate correlation between uncertainty and zenit
 
 LV: At the meeting at the end of January, supplementary CSAR and MITRA data were requested to enable a better comparison between CSAR and WSG. These data are still not available.
 
+**WF: CSAR and MITRA were operated whenever possible.** 
+
 KJ: There is currently a terrace renovation underway at PMOD, and it is not clear how long it will last. We need to address this issue during the AK meeting.
+
+**WF: The construction work has been finished and the solar tracker can be operated again without restrictions. Another day or two of construction will be required for installing of the new reeling, although I do not currently know when this will happen.**
+
+**The MITRA sensors underwent maintenance work during the construction break. The connector plugs were removed and the thermistors wiring soldered to the the PCB based on suggestion from the manufacturer (Davos Instruments AG).**
 
 NE provides an update on the possible impact of wind on the MITRA measurement uncertainty by presenting the data from 18 October 2021. The Allan deviation analysis, both segment-wise and gap-combined, was repeated using the MITRA data taken on 18 October 2021, with closed and open state durations of 20 minutes. Also with these data, the minimum of the Allan deviation curve was not reached. During the noon measurements, the transmittance remains constant, and therefore longer cycle periods (>10 min) are possible. The preliminary result from this analysis is that the recommended switching period remains 5 minutes. Additionally, a full-day measurement in either the closed or open state is required to determine how possible instrumental drift might affect the position of the minimum in the Allan deviation curve.
 
+**WF: The electronics readout noise of the MITRA is low. As Isabelle has already pointed out, during dark measurements all three thermistors are highly correlated over short periods (minutes). Which noise source is expected to be reduced by averaging? How do we distinguish noise from real variability? To optimize the technical performance of the MITRA, I suggest the Allen deviation curve should be processed for individual thermistor readings instead of the transmittance value. ** 
+
+**NE: The Allan deviation analysis was performed with the derived detector ratio, not with the transmittance value.**
+
 LV: During IPCXIV, the switching period was 2 minutes, meaning that the uncertainty was higher. These measurements should be repeated. We need more data and longer periods.
+
+**WF: The suggested Allen deviation curve on the thermistor readings could be used to check this opinion.** 
 
 KJ: The last slide indicates that if the averaging is performed for long enough, there is hope that the Allan deviation curve will go down and the uncertainty will decrease.
 
@@ -30,6 +42,8 @@ KJ: Perhaps the outcome of the most recent audit should be added to the agenda o
 LV: We should communicate to WMO that we are not progressing fast enough to be ready in June.
 
 KJ: It is not a foregone conclusion that PMOD will never be ready; it is just not ready now. We can also explain why. The fact is that things are progressing more slowly than anticipated.
+
+**WF: PMOD is ready to operate the CSAR and MITRA according to the SOPs. On May 7th, a peer audit by PTB formulated no complaints or requested changes to the submitted documentation (device description, standard operating procedures). The evaluation is not yet fully documented but will be based on the outcome of Natalias work. **
 
 LV: The conclusion is that the current progress is not satisfactory.
 
