@@ -13,7 +13,7 @@ LV: At the meeting at the end of January, supplementary CSAR and MITRA data were
 
 **WF: CSAR and MITRA were operated whenever possible.** 
 
-KJ: There is currently a terrace renovation underway at PMOD, and it is not clear how long it will last. We need to address this issue during the AK meeting.
+JK: There is currently a terrace renovation underway at PMOD, and it is not clear how long it will last. We need to address this issue during the AK meeting.
 
 **WF: The construction work has been finished and the solar tracker can be operated again without restrictions. Another day or two of construction will be required for installing of the new reeling, although I do not currently know when this will happen.**
 
@@ -21,7 +21,7 @@ KJ: There is currently a terrace renovation underway at PMOD, and it is not clea
 
 NE provides an update on the possible impact of wind on the MITRA measurement uncertainty by presenting the data from 18 October 2021. The Allan deviation analysis, both segment-wise and gap-combined, was repeated using the MITRA data taken on 18 October 2021, with closed and open state durations of 20 minutes. Also with these data, the minimum of the Allan deviation curve was not reached. During the noon measurements, the transmittance remains constant, and therefore longer cycle periods (>10 min) are possible. The preliminary result from this analysis is that the recommended switching period remains 5 minutes. Additionally, a full-day measurement in either the closed or open state is required to determine how possible instrumental drift might affect the position of the minimum in the Allan deviation curve.
 
-**WF: The electronics readout noise of the MITRA is low. As Isabelle has already pointed out, during dark measurements all three thermistors are highly correlated over short periods (minutes). Which noise source is expected to be reduced by averaging? How do we distinguish noise from real variability? To optimize the technical performance of the MITRA, I suggest the Allen deviation curve should be processed for individual thermistor readings instead of the transmittance value. ** 
+**WF: The electronics readout noise of the MITRA is low. As Isabelle has already pointed out, during dark measurements all three thermistors are highly correlated over short periods (minutes). Which noise source is expected to be reduced by averaging? How do we distinguish noise from real variability? To optimize the technical performance of the MITRA, I suggest the Allen deviation curve should be processed for individual thermistor readings instead of the transmittance value.** 
 
 **NE: The Allan deviation analysis was performed with the derived detector ratio, not with the transmittance value.**
 
@@ -29,21 +29,21 @@ LV: During IPCXIV, the switching period was 2 minutes, meaning that the uncertai
 
 **WF: The suggested Allen deviation curve on the thermistor readings could be used to check this opinion.** 
 
-KJ: The last slide indicates that if the averaging is performed for long enough, there is hope that the Allan deviation curve will go down and the uncertainty will decrease.
+JK: The last slide indicates that if the averaging is performed for long enough, there is hope that the Allan deviation curve will go down and the uncertainty will decrease.
 
 LV: It is most likely that new data will not be available before the end of May because of the renovation work at PMOD.
 
-KJ: For the AK meeting in two weeks, the conclusion is that there is no chance of being ready for INFCOM. LV confirms this.
+JK: For the AK meeting in two weeks, the conclusion is that there is no chance of being ready for INFCOM. LV confirms this.
 
 PB thanked NE for the work performed, which contributed to a better understanding of instrument operation. However, there are still many open questions, and further work should be done before clear recommendations can be given to ET-RR.
 
-KJ: Perhaps the outcome of the most recent audit should be added to the agenda of the AK meeting. There should be an open discussion on how to proceed now with the transition of the SI-traceable CSAR, which is obviously not ready. There is potential that we should exploit, while mitigating any risks to the community, even if the transition takes longer.
+JK: Perhaps the outcome of the most recent audit should be added to the agenda of the AK meeting. There should be an open discussion on how to proceed now with the transition of the SI-traceable CSAR, which is obviously not ready. There is potential that we should exploit, while mitigating any risks to the community, even if the transition takes longer.
 
 LV: We should communicate to WMO that we are not progressing fast enough to be ready in June.
 
-KJ: It is not a foregone conclusion that PMOD will never be ready; it is just not ready now. We can also explain why. The fact is that things are progressing more slowly than anticipated.
+JK: It is not a foregone conclusion that PMOD will never be ready; it is just not ready now. We can also explain why. The fact is that things are progressing more slowly than anticipated.
 
-**WF: PMOD is ready to operate the CSAR and MITRA according to the SOPs. On May 7th, a peer audit by PTB formulated no complaints or requested changes to the submitted documentation (device description, standard operating procedures). The evaluation is not yet fully documented but will be based on the outcome of Natalias work. **
+**WF: PMOD is ready to operate the CSAR and MITRA according to the SOPs. On May 7th, a peer audit by PTB formulated no complaints or requested changes to the submitted documentation (device description, standard operating procedures). The evaluation is not yet fully documented but will be based on the outcome of Natalias work.**
 
 LV: The conclusion is that the current progress is not satisfactory.
 
